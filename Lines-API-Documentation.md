@@ -1,4 +1,4 @@
-**NOTE: This page is a work in progress. It is not finished and is not a final version.*
+**NOTE: This page is a work in progress. It is not finished and is not a final version.**
 
 # Namespaces
 `Lines` - This is a global namespace.
