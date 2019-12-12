@@ -9,7 +9,7 @@ Right now, I can guarantee that the Lines API will work on UNIX and UNIX-like sy
 # How do I use the Lines API?
 To use the Lines API, first, you need to have the appropriate libraries installed and their headers. For example, if you want to use liblines, you'll need to have that installed and you'll need the appropriate file, `lines-api.h`, installed.
 
-When compiling your application, you'll need to add the following flag to g++: `-l<library>`, replacing `<library>` with the library name you want to use. For example, if you're using `liblines`, you would add the following flag to g++: `-lliblines`.
+If you're using g++ or similar, when compiling, you'll need to add the following flag to g++: `-l<library>`, replacing `<library>` with the library name you want to use. For example, if you're using `liblines`, you would add the following flag to g++: `-lliblines`.
 
 # Notes
 1. `liblines` is GPL licensed. They are intended for Lines use only, but with the API, you can use these libraries.
