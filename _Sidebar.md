@@ -3,7 +3,7 @@
 ### Lines API
 [Lines API](https://github.com/generic-pers0n/lines/wiki/Lines-API)
 
-[Using the API](https://github.com/generic-pers0n/lines/wiki/Lines-API-Documentation)
+[API Documentation](https://github.com/generic-pers0n/lines/wiki/Lines-API-Documentation)
 
 ### Compiling and Installing
 [Compiling and Installing](https://github.com/generic-pers0n/lines/wiki/Compiling-and-Installing)
