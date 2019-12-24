@@ -15,6 +15,6 @@ To use the Lines API, first, you need to have the appropriate libraries installe
 | `util.h`      | liblines-util    | `-lliblines-util`   |
 
 # Notes
-1. `liblines` is GPL licensed. They are intended for Lines use only, but with the API, you can use these libraries.
+1. `liblines` and `liblines-util` is GPL licensed. They are intended for Lines use only, but with the API, you can use these libraries.
 
-2. There are some internal functions that aren't available through the API. This could be for a number of reasons, including the fact that they may be an internal function.
+2. There are some internal functions that supposed to be for internal use. However, you can use these functions if you want.
