@@ -5,7 +5,7 @@
 
 [API Documentation](https://github.com/generic-pers0n/lines/wiki/Lines-API-Documentation)
 
-### Compiling and Installing
+### Building
 [Compiling and Installing](https://github.com/generic-pers0n/lines/wiki/Compiling-and-Installing)
 
 ### Using Lines
