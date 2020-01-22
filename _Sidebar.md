@@ -15,4 +15,4 @@
 [liblines](https://github.com/generic-pers0n/lines/wiki/liblines)
 
 ### Misc.
-[Partially made during a Xoads livestream](https://github.com/generic-pers0n/lines/wiki/%22Partially-made-during-a-Xoads-live-stream%22)
+None at the moment. Maybe there's a page that needs to be added to this category?
