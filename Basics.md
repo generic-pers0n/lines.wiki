@@ -18,7 +18,7 @@ On older versions of Lines, you'll see a screen like this:
 
 ![Lines old main screen](img/main_screen_old.png "Old Lines main screen")
 
-**Note**: For more information, see [(v2.1.1) Basics](Old-Basics.md)
+**Note**: For more information, see [(v2.1.1) Basics](Old-Basics.md) (non-existent page)
 
 ## Options
 
