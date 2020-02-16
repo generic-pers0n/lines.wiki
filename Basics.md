@@ -22,7 +22,7 @@ On older versions of Lines, you'll see a screen like this:
 
 ## Options
 
-In lines v3.0 and above, you'll have several of the following commands:
+In Lines v3.0 and above, you'll have several of the following commands:
 
 * 'coordinate'
 * 'slope'
