@@ -4,7 +4,10 @@ Using Lines is simple. You need to install and run it, choose an option, and giv
 
 # Setup
 
-Before you start Lines, you need to install Lines. To do this, copy `lines` to `/bin` and `liblines` to `/lib64`. If you don't want to install Lines, then you'll need to export a variable called `LD_LIBRARY_PATH`. This variable contains information of where the libraries Lines uses are.(e.g. `~/Desktop/Lines/src`).
+Before you start Lines, you need to install Lines. To do this, copy `lines` to `/bin` and `liblines` to `/lib64`. If you don't want to install Lines, then you'll need to export a variable called `LD_LIBRARY_PATH`. This variable should contain the information of where the libraries Lines uses are.(e.g. `~/Desktop/Lines/src`). To export this variable, run the following command: `export LD_LIBRARY_PATH=/path/to/liblines.so`.
+
+Note that this is only applicable to Linux (and perhaps other UNIX-like systems). This does not apply to Windows and a few other systems.
+
 
 **NOTE:** Starting with Lines v2.1.1, there will be a portable version. You can just run the portable version without installing anything.
 
