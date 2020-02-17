@@ -35,4 +35,10 @@ In Lines v3.0 and above, you'll have several of the following commands:
 The coordinate command allows you to find a graph's equation, y-intercept, and slope. When you run this command, you will be asked for 2 coordinate points.
 
 #### Inputting coordinate points in Lines
-As you may already know, coordinate points are in the following format: (x, y). In Lines, you input coordinate points in the following format: x y. You **cannot** input coordinate points with parenthesis or commas. Doing so will result in undefined behavior.
+As you know, coordinate points are in the following format: (x, y). In Lines, you input coordinate points in the following format: x y. You **cannot** input coordinate points with parenthesis or commas. Doing so will result in undefined behaviour.
+
+### The 'slope' command
+The slope command is basically the same as the coordinate command, but with a few differences:
+
+* To find the graph's equation and y-intercept, you need to input a slope and one coordinate point
+* You are only finding the equation and y-intercept because you already know the slope
