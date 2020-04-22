@@ -4,28 +4,21 @@ Using Lines is simple. You need to install and run it, choose an option (or run 
 
 # Setup
 
-Before you start Lines, you need to install Lines. To do this, copy `lines` to `/bin` and `liblines` to `/lib64`. If you don't want to install Lines, then you'll need to export a variable called `LD_LIBRARY_PATH`. This variable should contain the information of where the libraries Lines uses are.(e.g. `~/Desktop/Lines/src`). To export this variable, run the following command: `export LD_LIBRARY_PATH=/path/to/liblines.so`.
+**NOTE:** The following steps are only applicable to Linux/UNIX systems.
 
-Note that this is only applicable to Linux (and perhaps other UNIX-like systems). This does not apply to Windows and other systems.
+Setting up Lines is easy. You need to install Lines to /usr/bin or /bin, of which it will depend on your system. You also need to install liblines to /usr/lib64 or /lib64 (again, depends on your system).
 
-
-**NOTE:** Starting with Lines v2.1.1, there will be a portable version. You can just run the portable version without installing anything.
+**NOTE:** Starting with Lines v2.1.1, there is a portable version. You can just run the portable version without installing anything.
 
 # Using Lines
 
 After you've installed Lines, you need to run `lines` or do `./lines_portable`. Once you've done that, you'll get a screen like the following shown below:
 
-![Lines main screen](img/main_screen.png "The Lines main screen")
-
-On older versions of Lines, you'll see a screen like this:
-
-![Lines old main screen](img/main_screen_old.png "Old Lines main screen")
-
-**Note**: For more information, see [(v2.1.1) Basics](Old-Basics.md) (non-existent page)
+![Main screen of lines](img/main_screen.png "The Lines main screen")
 
 ## Options
 
-In Lines v3.0 and above, you'll have several of the following commands:
+You'll have several of the following commands:
 
 * 'coordinate'
 * 'slope'
