@@ -3,11 +3,6 @@
 ### Using Lines
 [Basics](https://github.com/generic-pers0n/lines/wiki/Basics)
 
-### Lines API
-[Lines API](https://github.com/generic-pers0n/lines/wiki/Lines-API)
-
-[API Documentation](https://github.com/generic-pers0n/lines/wiki/Lines-API-Documentation)
-
 ### Building
 [Compiling and Installing](https://github.com/generic-pers0n/lines/wiki/Compiling-and-Installing)
 
