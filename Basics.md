@@ -20,6 +20,12 @@ After you've installed Lines, you need to run `lines` or do `./lines_portable`. 
 
 ![Main screen of lines](img/main_screen.png "The Lines main screen")
 
+## Inputting coordinate points in Lines
+As you may know, coordinate points are in the following format: (x, y). In Lines, you **must** input coordinate points in the following format: x y. You **cannot** input coordinate points with parenthesis or commas. Doing so will result in undefined behavior.
+
+### Inputting the slope of an equation in Lines
+Typically, the slope of a linear graph is represented as _mx_. In Lines, when you need to input the slope, _only input the number_. Do **NOT** input the number with _x_. Doing so will also result in undefined behavior.
+
 ## Options
 
 You'll have several of the following commands:
@@ -44,9 +50,6 @@ The equation of this graph is y=x+1
 The slope of this graph is 1
 The y-intercept of this graph is (0, 1)
 ```
-
-#### Inputting coordinate points in Lines
-As you may know, coordinate points are in the following format: (x, y). In Lines, you input coordinate points in the following format: x y. You **cannot** input coordinate points with parenthesis or commas. Doing so will result in undefined behaviour.
 
 ### The 'slope' command
 The slope command is basically the same as the coordinate command, but with a few differences:
