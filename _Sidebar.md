@@ -1,13 +1,13 @@
 **Pages by Category**
 
 ### Using Lines
-[Basics](https://github.com/generic-pers0n/lines/wiki/Basics)
+[Basics](Basics.md)
 
 ### Building
-[Compiling and Installing](https://github.com/generic-pers0n/lines/wiki/Compiling-and-Installing)
+[Compiling and Installing](Compiling-and-Installing.md)
 
 ### Libraries
-[liblines](https://github.com/generic-pers0n/lines/wiki/liblines)
+[liblines](liblines.d)
 
 ### Misc.
 None at the moment. Maybe there's a page that needs to be added to this category?
