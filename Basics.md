@@ -76,7 +76,7 @@ As with the ability to generate coordinate points many ways, you'll also get the
 * default
 * single
 
-The following subcommands exist in gencoor, but are subject to removal and are currently disable:
+The following subcommands exist in gencoor, but are subject to removal and are currently disabled:
 
 * write
 
