@@ -1,9 +1,11 @@
 **Pages by Category**
 
-### Using Lines
-[Basics](Basics.md)
+### General Information
+[Using Lines](Basics.md)
+[Using Lines (v2.1.1 and below)](Old-Basics.md)
+[Lines vs Lines Portable](Lines-vs-Lines-Portable.md)
 
-### Building
+### Building Lines
 [Compiling and Installing](Compiling-and-Installing.md)
 
 ### Libraries
@@ -13,4 +15,4 @@
 [Lines v3.1 Agenda](Lines-v3.1-Agenda.md)
 
 ### Misc.
-None at the moment. Maybe there's a page that needs to be added to this category?
+[Use of system() in Lines](Use-of-system()-in-Lines.md)
