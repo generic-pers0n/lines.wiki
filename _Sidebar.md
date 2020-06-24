@@ -2,7 +2,9 @@
 
 ### General Information
 [Using Lines](Basics.md)
+
 [Using Lines (v2.1.1 and below)](Old-Basics.md)
+
 [Lines vs Lines Portable](Lines-vs-Lines-Portable.md)
 
 ### Building Lines
