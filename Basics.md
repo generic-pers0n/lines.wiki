@@ -14,6 +14,8 @@ Setting up Lines is easy. You just need to install Lines to /usr/bin, with libli
 
 There is not setup required. You do not need to install Lines to any directory. You can simply run it from the command prompt without issue.
 
+If you want to install it, then all you just need to do is to create a directory in `C:\Program Files` or `C:\Program Files (x86)` (depending on what version of Lines you have) and copy the appropriate files to those directories.
+
 # Using Lines
 
 After you've installed Lines, you need to run `lines` or do `./lines_portable`. Once you've done that, you'll get a screen like the following shown below:
