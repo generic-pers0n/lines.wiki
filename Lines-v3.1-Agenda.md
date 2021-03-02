@@ -2,12 +2,11 @@
 **Note**: anything with strikeout means it's been done already
 
 #### Additions
-* Add fraction support to Lines
+* <s>Add fraction support to Lines</s>
 
 #### Changes
 * <s>Deprecate 'gencoor default', remove 'gencoor write'.</s>
 * Code cleanups
-* Restructuring of Lines (introducing the concept of "components")
 
 #### Fixes
 * <s> Fix [issue #13](https://github.com/generic-pers0n/lines/issues/13)</s>
