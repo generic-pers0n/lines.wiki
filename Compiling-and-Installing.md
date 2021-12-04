@@ -32,8 +32,13 @@ To compile Lines is simple. You just need to run `make`. To install Lines, you n
 `lines`: The default build target. **Note**: starting in v3.1, this builds a position independent binary (or position independent executable, PIE for short) and do not have debug information. Previous versions had debug information built into their binaries and were not position independent.
 
 `portable` (v2.1.1+): This target builds portable version of Lines. **Note**: starting in Lines v3.0, Lines is able to detect if it's a portable version by detecting if the `PORT` macro is defined. In v2.1.1, this is not the case.
+
 `install`: This target installs Lines to the necessary system directories on Linux/UNIX like systems.
+
 `clean` (v3.1+): This target cleans up any made binaries for liblines and Lines.
+
 `lines`: This is the default target (should be named 'default').
+
 `no-pie` (v3.1+): This target produces a non position independent binary.
+
 `debug` (v3.1+): This target produces a binary suitable for debugging. You'll also notice a few other changes, such as more information displayed in the about screen of Lines.
